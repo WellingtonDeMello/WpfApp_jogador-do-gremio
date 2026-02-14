@@ -19,11 +19,12 @@ namespace WpfApp_jogador_do_gremio
         public MainWindow()
         {
             InitializeComponent();
+         
         }
 
         private void CVV_TextChanged(object sender, TextChangedEventArgs e)
         {
-            if (CVV.Text.Length > 100 && CVV.Text.Length < 200)
+            if (Txt_Cvv.Text.Length > 100 && Txt_Cvv.Text.Length < 200)
             {
 
             }
@@ -34,34 +35,56 @@ namespace WpfApp_jogador_do_gremio
             {
                 int numero;
 
-                if (int.TryParse(CVV.Text, out numero))
+                if (!int.TryParse(Txt_Cvv.Text, out numero))
                 {
-                    if (numero > 001 && numero < 200)
-                    {
-                        WindowCV CV = new WindowCV();
-                        CV.Show();
-                    }
+                    MessageBox.Show("CVV inválido. Digite apenas números.");
+                    return;
                 }
 
-                if (int.TryParse(CVV.Text, out numero))
+                if (numero > 0 && numero < 201)
                 {
-                    if (numero > 201 && numero < 500)
-                    {
-                        WindowEdenilson Super = new WindowEdenilson();
-                        Super.Show();
-                    }
+                    WindowCV CV = new WindowCV();
+                    CV.Show();
                 }
-
-                if (int.TryParse(CVV.Text, out numero))
+                else if (numero > 200 && numero < 501)
                 {
-                    if (numero > 501 && numero < 999)
-                    {
-                        WindowCristaldo vagabundo = new WindowCristaldo();
-                        vagabundo.Show();
-                    }
+                    WindowEdenilson Super = new WindowEdenilson();
+                    Super.Show();
                 }
-
+                else if (numero > 500 && numero < 1000)
+                {
+                    WindowCristaldo vagabundo = new WindowCristaldo();
+                    vagabundo.Show();
+                }
+                else
+                {
+                    MessageBox.Show("CVV fora do intervalo permitido.");
+                }
             }
         }
+        // Bloqueia letras e simbolos. valida tanto o numero do cartão quanto o cvv.
+        private void SomenteNumeros(object sender, TextCompositionEventArgs e)
+        {
+            e.Handled = !char.IsDigit(e.Text, 0);
+        }
+        
+
+        //Aceita só 01/25, 12/30, etc evita datas invalidas.
+        private void DataValidade(object sender, TextCompositionEventArgs e)
+        {
+            TextBox tb = sender as TextBox;
+            string texto = tb.Text.Insert(tb.SelectionStart, e.Text);
+
+            e.Handled = !System.Text.RegularExpressions.Regex
+                .IsMatch(texto, @"^(0[1-9]|1[0-2])\/\d{0,2}$");
+        }
+        //Valida se tem letras no textbox, aceita acentos, não aceita numeros.
+        private void SomenteLetras(object sender, TextCompositionEventArgs e)
+        {
+            e.Handled = !System.Text.RegularExpressions.Regex
+        .IsMatch(e.Text, @"^[a-zA-ZÀ-ú\s]+$");
+        }
+
     }
+
 }

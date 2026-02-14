@@ -31,13 +31,16 @@
         </Image>
         <Label Content="Número do cartão
                " HorizontalAlignment="Left" Margin="278,160,0,0" VerticalAlignment="Top" Foreground="White" FontSize="16" Width="142"/>
-        <TextBox HorizontalAlignment="Left" Margin="282,190,0,0" TextWrapping="Wrap" Text="" VerticalAlignment="Top" Width="255"/>
+        <TextBox x:Name="Txt_NumCadastro" HorizontalAlignment="Left" Margin="282,190,0,0" TextWrapping="Wrap" Text="" VerticalAlignment="Top" Width="255" MaxLength="16"
+         PreviewTextInput="SomenteNumeros" TextChanged="Txt_NumCadastro_TextChanged"/>
         <Label Content="Data de válidade" HorizontalAlignment="Left" Margin="278,221,0,0" VerticalAlignment="Top" Foreground="White" FontSize="16"/>
-        <TextBox HorizontalAlignment="Left" Margin="284,250,0,0" TextWrapping="Wrap" Text="" VerticalAlignment="Top" Width="124"/>
+        <TextBox x:Name="Txt_Data" HorizontalAlignment="Left" Margin="284,250,0,0" TextWrapping="Wrap" Text="" VerticalAlignment="Top" Width="124" MaxLength="5"
+         PreviewTextInput="DataValidade"/>
         <Label Content="CVV" HorizontalAlignment="Left" Margin="284,275,0,0" VerticalAlignment="Top" FontSize="16" Foreground="White"/>
-        <TextBox x:Name="CVV" HorizontalAlignment="Left" Margin="285,305,0,0" TextWrapping="Wrap" Text="" VerticalAlignment="Top" Width="120" TextChanged="CVV_TextChanged"/>
+        <TextBox x:Name="Txt_Cvv" HorizontalAlignment="Left" Margin="285,305,0,0" TextWrapping="Wrap" Text="" VerticalAlignment="Top" Width="120" TextChanged="CVV_TextChanged" MaxLength="4"
+         PreviewTextInput="SomenteNumeros"/>
         <Label Content="Nome completo" HorizontalAlignment="Left" Margin="278,333,0,0" VerticalAlignment="Top" FontSize="16" Foreground="White"/>
-        <TextBox HorizontalAlignment="Left" Margin="284,362,0,0" TextWrapping="Wrap" Text="" VerticalAlignment="Top" Width="260"/>
+        <TextBox x:Name="Txt_Nome" HorizontalAlignment="Left" Margin="284,362,0,0" TextWrapping="Wrap" Text="" VerticalAlignment="Top" Width="260" PreviewTextInput="SomenteLetras"/>
         <Button x:Name="verificar" Content="           VERIFICAR          " HorizontalAlignment="Left" Margin="332,396,0,0" VerticalAlignment="Top" Width="156" Foreground="Black" BorderBrush="#FFECD9D9" Background="White" Click="verificar_Click"/>
 
     </Grid>
