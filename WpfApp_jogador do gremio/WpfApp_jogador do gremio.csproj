@@ -1,0 +1,32 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net9.0-windows</TargetFramework>
+    <RootNamespace>WpfApp_jogador_do_gremio</RootNamespace>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <UseWPF>true</UseWPF>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <None Remove="Captura de tela 2026-02-11 194415.png" />
+    <None Remove="criss.jpg" />
+    <None Remove="cv.jpg" />
+    <None Remove="edee.jpg" />
+    <None Remove="elenco-gremio-perfilado-antes-jogo-2025.jpg" />
+    <None Remove="reshitpost-shitposter-in-another-world-23811087-180420221336.png" />
+    <None Remove="YGXJJw56_400x400.jpg" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Resource Include="Captura de tela 2026-02-11 194415.png" />
+    <Resource Include="criss.jpg" />
+    <Resource Include="cv.jpg" />
+    <Resource Include="edee.jpg" />
+    <Resource Include="elenco-gremio-perfilado-antes-jogo-2025.jpg" />
+    <Resource Include="reshitpost-shitposter-in-another-world-23811087-180420221336.png" />
+    <Resource Include="YGXJJw56_400x400.jpg" />
+  </ItemGroup>
+
+</Project>

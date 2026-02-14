@@ -1,0 +1,44 @@
+﻿<Window x:Class="WpfApp_jogador_do_gremio.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:WpfApp_jogador_do_gremio"
+        mc:Ignorable="d"
+        Title="MainWindow" Height="450" Width="800">
+    <Grid Background="#FF1096E0">
+        <Label Content="DESCUBRA QUAL JOGADOR DO GRÊMIO VOCÊ SERIA" HorizontalAlignment="Left" Margin="148,0,0,0" VerticalAlignment="Top" FontSize="20" Background="{x:Null}" Foreground="White" FontWeight="Bold"/>
+        <Image HorizontalAlignment="Left" Height="150" Margin="-2,-4,0,0" VerticalAlignment="Top" Width="176" Source="/YGXJJw56_400x400.jpg" RenderTransformOrigin="0.5,0.5">
+            <Image.RenderTransform>
+                <TransformGroup>
+                    <ScaleTransform/>
+                    <SkewTransform/>
+                    <RotateTransform Angle="-0.421"/>
+                    <TranslateTransform/>
+                </TransformGroup>
+            </Image.RenderTransform>
+        </Image>
+        <Image HorizontalAlignment="Left" Height="170" Margin="659,0,0,0" VerticalAlignment="Top" Width="143" Source="/Captura de tela 2026-02-11 194415.png" Stretch="Fill"/>
+        <Image HorizontalAlignment="Left" Height="126" Margin="234,36,0,0" VerticalAlignment="Top" Width="345" Source="/elenco-gremio-perfilado-antes-jogo-2025.jpg" RenderTransformOrigin="0.5,0.5" Stretch="Fill">
+            <Image.RenderTransform>
+                <TransformGroup>
+                    <ScaleTransform/>
+                    <SkewTransform AngleX="1.636"/>
+                    <RotateTransform/>
+                    <TranslateTransform X="3.07"/>
+                </TransformGroup>
+            </Image.RenderTransform>
+        </Image>
+        <Label Content="Número do cartão
+               " HorizontalAlignment="Left" Margin="278,160,0,0" VerticalAlignment="Top" Foreground="White" FontSize="16" Width="142"/>
+        <TextBox HorizontalAlignment="Left" Margin="282,190,0,0" TextWrapping="Wrap" Text="" VerticalAlignment="Top" Width="255"/>
+        <Label Content="Data de válidade" HorizontalAlignment="Left" Margin="278,221,0,0" VerticalAlignment="Top" Foreground="White" FontSize="16"/>
+        <TextBox HorizontalAlignment="Left" Margin="284,250,0,0" TextWrapping="Wrap" Text="" VerticalAlignment="Top" Width="124"/>
+        <Label Content="CVV" HorizontalAlignment="Left" Margin="284,275,0,0" VerticalAlignment="Top" FontSize="16" Foreground="White"/>
+        <TextBox x:Name="CVV" HorizontalAlignment="Left" Margin="285,305,0,0" TextWrapping="Wrap" Text="" VerticalAlignment="Top" Width="120" TextChanged="CVV_TextChanged"/>
+        <Label Content="Nome completo" HorizontalAlignment="Left" Margin="278,333,0,0" VerticalAlignment="Top" FontSize="16" Foreground="White"/>
+        <TextBox HorizontalAlignment="Left" Margin="284,362,0,0" TextWrapping="Wrap" Text="" VerticalAlignment="Top" Width="260"/>
+        <Button x:Name="verificar" Content="           VERIFICAR          " HorizontalAlignment="Left" Margin="332,396,0,0" VerticalAlignment="Top" Width="156" Foreground="Black" BorderBrush="#FFECD9D9" Background="White" Click="verificar_Click"/>
+
+    </Grid>
+</Window>
