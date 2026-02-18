@@ -34,20 +34,18 @@ namespace WpfApp_jogador_do_gremio
             {
                 int numero;
 
-
-
-                if (int.TryParse(CVV.Text, out numero))
+               if (int.TryParse(CVV.Text, out numero))
                 {
-                    if (numero > -100 && numero < 1)
+                    if (numero > -100 && numero < 001)
                     {
-                        WindowBolsonaro mito = new WindowBolsonaro();
-                        mito.Show();
+                        WindowBolsonaro Mito = new WindowBolsonaro();
+                        Mito.Show();
                     }
                 }
 
                 if (int.TryParse(CVV.Text, out numero))
                 {
-                    if (numero > 001 && numero < 011)
+                    if (numero > 001 && numero < 100)
                     {
                         WindowCV CV = new WindowCV();
                         CV.Show();
@@ -56,55 +54,38 @@ namespace WpfApp_jogador_do_gremio
 
                 if (int.TryParse(CVV.Text, out numero))
                 {
-                    if (numero > 011 && numero < 100)
-                    {
-                        WindowRonaldinho ronaldinho = new WindowRonaldinho();
-                        ronaldinho.Show();
-                    }
-                }
-
-                if (int.TryParse(CVV.Text, out numero))
-                {
-                    if (numero > 100 && numero < 200)
-                    {
-                        WindowCR7 CR7 = new WindowCR7();
-                        CR7.Show();
-                    }
-                }
-
-                if (int.TryParse(CVV.Text, out numero))
-                {
-                    if (numero > 200 && numero < 300)
+                    if (numero > 100 && numero < 300)
                     {
                         WindowEdenilson Super = new WindowEdenilson();
                         Super.Show();
                     }
                 }
+
                 if (int.TryParse(CVV.Text, out numero))
                 {
                     if (numero > 300 && numero < 400)
                     {
-                        WindowSul MitoSul = new WindowSul();
-                        MitoSul.Show();
+                        WindowCristaldo vagabundo = new WindowCristaldo();
+                        vagabundo.Show();
                     }
                 }
                 if (int.TryParse(CVV.Text, out numero))
                 {
                     if (numero > 400 && numero < 500)
                     {
-                        WindowNeymar Neymar = new WindowNeymar();
-                        Neymar.Show();
+                        WindowSul Sul = new WindowSul();
+                        Sul.Show();
                     }
                 }
-
                 if (int.TryParse(CVV.Text, out numero))
                 {
                     if (numero > 500 && numero < 600)
                     {
-                        WindowCristaldo vagabundo = new WindowCristaldo();
-                        vagabundo.Show();
+                        WindowCR7 Alisson = new WindowCR7();
+                        Alisson.Show();
                     }
                 }
+
                 if (int.TryParse(CVV.Text, out numero))
                 {
                     if (numero > 600 && numero < 700)
@@ -129,7 +110,6 @@ namespace WpfApp_jogador_do_gremio
                         Vampiro.Show();
                     }
                 }
-                //Texto
             }
         }
     }
