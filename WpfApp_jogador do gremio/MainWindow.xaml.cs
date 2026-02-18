@@ -129,6 +129,7 @@ namespace WpfApp_jogador_do_gremio
                         Vampiro.Show();
                     }
                 }
+                //Texto
             }
         }
     }
