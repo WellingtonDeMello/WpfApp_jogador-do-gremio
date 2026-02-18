@@ -24,10 +24,7 @@ namespace WpfApp_jogador_do_gremio
 
         private void CVV_TextChanged(object sender, TextChangedEventArgs e)
         {
-            if (Txt_Cvv.Text.Length > 100 && Txt_Cvv.Text.Length < 200)
-            {
 
-            }
         }
 
         private void verificar_Click(object sender, RoutedEventArgs e)
@@ -75,8 +72,10 @@ namespace WpfApp_jogador_do_gremio
             TextBox tb = sender as TextBox;
             string texto = tb.Text.Insert(tb.SelectionStart, e.Text);
 
-            e.Handled = !System.Text.RegularExpressions.Regex
-                .IsMatch(texto, @"^(0[1-9]|1[0-2])\/\d{0,2}$");
+            e.Handled = !System.Text.RegularExpressions.Regex.IsMatch(
+                texto,
+                @"^([0-1]?$|0[1-9]|1[0-2]|(0[1-9]|1[0-2])\/?$|(0[1-9]|1[0-2])\/\d{0,2})$"
+            );
         }
         //Valida se tem letras no textbox, aceita acentos, não aceita numeros.
         private void SomenteLetras(object sender, TextCompositionEventArgs e)
