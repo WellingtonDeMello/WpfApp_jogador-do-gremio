@@ -1,0 +1,14 @@
+﻿<Window x:Class="WpfApp_jogador_do_gremio.WindowBolsonaro"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:WpfApp_jogador_do_gremio"
+        mc:Ignorable="d"
+        Title="WindowBolsonaro" Height="450" Width="800">
+    <Grid>
+        <Image HorizontalAlignment="Left" Height="469" Margin="-34,-23,0,0" VerticalAlignment="Top" Width="851" Source="/25253324.jpg" Stretch="Fill"/>
+        <Label Content="Bolsomito" HorizontalAlignment="Left" Margin="652,183,0,0" VerticalAlignment="Top" FontSize="22" Foreground="White"/>
+
+    </Grid>
+</Window>

@@ -1,0 +1,14 @@
+﻿<Window x:Class="WpfApp_jogador_do_gremio.WindowRonaldinho"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:WpfApp_jogador_do_gremio"
+        mc:Ignorable="d"
+        Title="WindowRonaldinho" Height="450" Width="800">
+    <Grid>
+        <Image HorizontalAlignment="Left" Height="458" Margin="-26,-13,0,0" VerticalAlignment="Top" Width="871" Source="/Foto01.jpg" Stretch="Fill"/>
+        <Label Content="Ronaldinho Graudo" HorizontalAlignment="Left" Margin="473,54,0,0" VerticalAlignment="Top" Foreground="White" FontSize="22"/>
+
+    </Grid>
+</Window>

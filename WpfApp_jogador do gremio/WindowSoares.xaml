@@ -1,0 +1,23 @@
+﻿<Window x:Class="WpfApp_jogador_do_gremio.WindowSoares"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:WpfApp_jogador_do_gremio"
+        mc:Ignorable="d"
+        Title="WindowSoares" Height="450" Width="800">
+    <Grid>
+        <Image HorizontalAlignment="Center" Height="474" VerticalAlignment="Top" Width="830" Source="/luis-suarez-comemora-gol-do-gremio-sobre-o-sao-luiz-na-recopa-gaucha-1673999766508_v2_450x600.jpg" Stretch="Fill"/>
+        <Label Content="Luisito Soares" HorizontalAlignment="Left" Margin="588,72,0,0" VerticalAlignment="Top" Foreground="White" FontSize="24" RenderTransformOrigin="0.5,0.5">
+            <Label.RenderTransform>
+                <TransformGroup>
+                    <ScaleTransform/>
+                    <SkewTransform/>
+                    <RotateTransform Angle="16.106"/>
+                    <TranslateTransform/>
+                </TransformGroup>
+            </Label.RenderTransform>
+        </Label>
+
+    </Grid>
+</Window>

@@ -1,0 +1,14 @@
+﻿<Window x:Class="WpfApp_jogador_do_gremio.WindowSul"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:WpfApp_jogador_do_gremio"
+        mc:Ignorable="d"
+        Title="WindowSul" Height="450" Width="800">
+    <Grid>
+        <Image HorizontalAlignment="Left" Height="452" Margin="-16,0,0,0" VerticalAlignment="Top" Width="863" Source="/f9000769-b011-4c33-9f1b-cb6b0aa534e6.png" Stretch="Fill"/>
+        <Label Content="Mito do Sul" HorizontalAlignment="Left" Margin="311,48,0,0" VerticalAlignment="Top" FontSize="24" Foreground="White"/>
+
+    </Grid>
+</Window>

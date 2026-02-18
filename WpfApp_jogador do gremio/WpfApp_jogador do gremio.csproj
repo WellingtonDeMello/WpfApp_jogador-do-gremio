@@ -10,21 +10,37 @@
   </PropertyGroup>
 
   <ItemGroup>
+    <None Remove="25253324.jpg" />
     <None Remove="Captura de tela 2026-02-11 194415.png" />
     <None Remove="criss.jpg" />
     <None Remove="cv.jpg" />
     <None Remove="edee.jpg" />
+    <None Remove="EfMeCs7XgAUBdHQ.jpg" />
     <None Remove="elenco-gremio-perfilado-antes-jogo-2025.jpg" />
+    <None Remove="f9000769-b011-4c33-9f1b-cb6b0aa534e6.png" />
+    <None Remove="Foto01.jpg" />
+    <None Remove="Gemini_Generated_Image_2anf9w2anf9w2anf.png" />
+    <None Remove="Gemini_Generated_Image_h3iemvh3iemvh3ie.png" />
+    <None Remove="images.jpg" />
+    <None Remove="luis-suarez-comemora-gol-do-gremio-sobre-o-sao-luiz-na-recopa-gaucha-1673999766508_v2_450x600.jpg" />
     <None Remove="reshitpost-shitposter-in-another-world-23811087-180420221336.png" />
     <None Remove="YGXJJw56_400x400.jpg" />
   </ItemGroup>
 
   <ItemGroup>
+    <Resource Include="25253324.jpg" />
     <Resource Include="Captura de tela 2026-02-11 194415.png" />
     <Resource Include="criss.jpg" />
     <Resource Include="cv.jpg" />
     <Resource Include="edee.jpg" />
+    <Resource Include="EfMeCs7XgAUBdHQ.jpg" />
     <Resource Include="elenco-gremio-perfilado-antes-jogo-2025.jpg" />
+    <Resource Include="f9000769-b011-4c33-9f1b-cb6b0aa534e6.png" />
+    <Resource Include="Foto01.jpg" />
+    <Resource Include="Gemini_Generated_Image_2anf9w2anf9w2anf.png" />
+    <Resource Include="Gemini_Generated_Image_h3iemvh3iemvh3ie.png" />
+    <Resource Include="images.jpg" />
+    <Resource Include="luis-suarez-comemora-gol-do-gremio-sobre-o-sao-luiz-na-recopa-gaucha-1673999766508_v2_450x600.jpg" />
     <Resource Include="reshitpost-shitposter-in-another-world-23811087-180420221336.png" />
     <Resource Include="YGXJJw56_400x400.jpg" />
   </ItemGroup>
