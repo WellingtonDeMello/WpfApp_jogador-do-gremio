@@ -24,7 +24,7 @@ namespace WpfApp_jogador_do_gremio
 
         private void CVV_TextChanged(object sender, TextChangedEventArgs e)
         {
-
+            ////
         }
 
         private void verificar_Click(object sender, RoutedEventArgs e)
